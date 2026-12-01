@@ -7,3 +7,17 @@
 
 
 Gridding of EMODnet Physics variable
+
+## Objectives
+
+The main objective of this project is the generation of gridding maps of velocity in the ocean.
+
+## Data and methods
+
+## Data sources
+
+Different data sources for the velocity can be considered.
+
+### Copernicus Marine Service
+
+https://data.marine.copernicus.eu/product/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/description
